@@ -1,0 +1,16 @@
+
+
+{
+    "salt": "freRZg\/T54v\/0sbvf7Egew==",
+    "chunks": [
+        {
+            "algo": "aes_ctr",
+            "nonce": "QBA5ssaJaqp2QyoJvwKfeg==",
+            "ciphertext": "SsidW\/hScR7jGLpC0+4rmQn0F2d0fF9Chg=="
+        }
+    ],
+    "total_chunks": 1,
+    "chunk_size": 64,
+    "is_binary": false,
+    "hmac": "P80shWfkoSvp4YvzNwYnDNBnuaoj1NQepRrQzN6csjU="
+}

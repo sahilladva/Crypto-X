@@ -1,0 +1,16 @@
+
+
+{
+    "salt": "Jhskh0KTVlBX4USOmFee3w==",
+    "chunks": [
+        {
+            "algo": "aes_ctr",
+            "nonce": "3Vook1+1JYr\/uly9\/plcGw==",
+            "ciphertext": "eA6uUYTR5hE8waJW8Bo="
+        }
+    ],
+    "total_chunks": 1,
+    "chunk_size": 64,
+    "is_binary": false,
+    "hmac": "1+2l2RbMzy\/evNc5iIShy9HpADuEGn4D5jUDFh73S2c="
+}

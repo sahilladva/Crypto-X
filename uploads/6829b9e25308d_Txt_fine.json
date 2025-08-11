@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CryptoX - Advanced Encryption Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
+  <style>
+    :root {
+      --primary-color: #1a1a1a;
+      --secondary-color: #2d2d2d;
+      --accent-color: #4e4feb;
+      --text-color: #ffffff;
+      --light-text: #e0e0e0;
+      --dark-gray: #333333;
+      --medium-gray: #555555;
+      --light-gray: #888888;
+      --card-bg: #222222;
+      --border-color: #444444;
+    }
+    
+    body {
+      background-color: var(--primary-color);
+      color: var(--text-color);
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+    
+    .navbar {
+      background-color: rgba(0, 0, 0, 0.8) !important;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    }
+    
+    .navbar-brand {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--text-color) !important;
+    }
+    
+    .navbar-brand span {
+      color: var(--accent-color);
+    }
+    
+    .nav-link {
+      color: var(--light-text) !important;
+      font-weight: 500;
+      margin: 0 10px;
+      position: relative;
+      transition: all 0.3s ease;
+    }
+    
+    .nav-link:after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: 0;
+      left: 0;
+      background-color: var(--accent-color);
+      transition: width 0.3s ease;
+    }
+    
+    .nav-link:hover:after {
+      width: 100%;
+    }
+    
+    .nav-link.active {
+      color: var(--accent-color) !important;
+    }
+    
+    .hero-section {
+      position: relative;
+      height: 80vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+    
+    #hero-canvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: -1;
+    }
+    
+    .hero-content {
+      padding: 2rem;
+      backdrop-filter: blur(5px);
+      background-color: rgba(30, 30, 30, 0.7);
+      border-radius: 20px;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+      z-index: 1;
+      max-width: 700px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    
+    .hero-content h1 {
+      font-size: 3.2rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;{
+    "salt": "L\/HHb7A8XJJppEWEfp00bw==",
+    "chunks": [
+        {
+            "algo": "aes_ctr",
+            "nonce": "BXoY7IFCavzch4\/1bORyUQ==",
+            "ciphertext": "+E3VxlsbZGmTth8="
+        }
+    ],
+    "total_chunks": 1,
+    "chunk_size": 64,
+    "is_binary": false,
+    "hmac": "FPaQMFAD8vZyv3SHnd24fk7neQtxjJisRwayTLyNms0="
+}

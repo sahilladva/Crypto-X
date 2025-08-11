@@ -1,0 +1,51 @@
+
+
+{
+    "salt": "x+FyQcDEldXoDIOosWVHJQ==",
+    "chunks": [
+        {
+            "algo": "chacha20",
+            "nonce": "m6qO+jmAsAGzhQtCzFNa8A==",
+            "ciphertext": "tOed79w+TBNs4TxciZ1zEVLjDWsu2ffA1fJ6D63C0AOR1u1c8+EJm6hIW2wOn85LPDBi6dMhOHyUZcyUKYlx7A=="
+        },
+        {
+            "algo": "chacha20",
+            "nonce": "M0y1gSP9JaQGtbvVvM7dXw==",
+            "ciphertext": "PKF6XbR4UIw4Qa7oBahvf0hy6cR4ffjdBJxbJG\/JKGLwNBpbl+tSc1qGYh89f4mpX4Lsn6zb\/y6JThs4Dj8f9Q=="
+        },
+        {
+            "algo": "chacha20",
+            "nonce": "OBcqM9Uinmx+2ssJItCGwg==",
+            "ciphertext": "WrYR7cWjR83i5NJAA3R5T0bc851iY4jh4gFgXdyavks+66dSdbNM12bNAwuCqnqhR3NVsh6a0ji1dY7rS1crlw=="
+        },
+        {
+            "algo": "chacha20",
+            "nonce": "yqHgrjp4a\/uXsqTfoooRTw==",
+            "ciphertext": "V+20FbURJZNl5+mNlLOBPGxC8QPu+h76jicSFE1Z8sFsVWMiK1FDc30tpngD\/ilcJsgnjN6V+jrsub5HdA4B0Q=="
+        },
+        {
+            "algo": "aes_ctr",
+            "nonce": "roO34TC6XZa5QpoP8uGENQ==",
+            "ciphertext": "OnNyAwjXyUgMQdlC376p2LD3WecUzL5+YFwO7VLCgIJOqMIJzkvaTMVC7Ez+\/0KgstYiDMih1JW94B7gAVI9eg=="
+        },
+        {
+            "algo": "aes_ctr",
+            "nonce": "k5LFmJLU1TUDW53Vx0b5EA==",
+            "ciphertext": "jcVRb2wTh2ktcJaVJ3JNDr4HcJTp8F1gSC5b1m5MZyioI0NXZGZPA66NCEaGoEBifk58IJsr2MT2LPIsPhI6aQ=="
+        },
+        {
+            "algo": "aes_ctr",
+            "nonce": "geBiRvwIy3owqXASmUutEw==",
+            "ciphertext": "9dP+4C9zIAUPObPmF+7LCk\/KG5ZfVJA\/nZezIAtAdl+iWW2HcKPm7Q22Co5XD4CON6b5mjyyxACu8ImlJeV4Fw=="
+        },
+        {
+            "algo": "aes_ctr",
+            "nonce": "BikZvFLnUkDKqpj2GoSzNA==",
+            "ciphertext": "+xhkA1y72LDRj5WgBANg8ndIgIM4XLwfFWrErlMKiQD5jhdv+kuMJfaI"
+        }
+    ],
+    "total_chunks": 8,
+    "chunk_size": 64,
+    "is_binary": false,
+    "hmac": "K9\/ux7yuRRYJzO0x5jKLQuWmOENw2SME3EKQlAZqv6g="
+}
